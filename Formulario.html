@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <header>
+        <main>
+            <h1> Formulario De Relevamiento Hardware </h1>
+            <h3>Definición De Relevamiento de Hardware</h3>
+            <h4> Un relevamiento es un registro que se hace a un equipo informático para revisar el estado de sus componentes. Sirve para comprobar cuáles funcionan correctamente y cuáles presentan fallas. Además, se lleva un historial de las tareas o cambios realizados en el equipo para tener un control de todo lo que se hizo.</h4> <br>
+            <div>
+                <form>
+                    <h3>Datos personales y descripción</h3>
+                    <label id="NA">Nombre y Apellido:</label>
+                    <input type="text"> 
+                    <br><br>
+
+                    <label id="ID">ID:</label>
+                    <input type="number"> 
+                    <br><br>
+
+                    <label id="Fecha">Ingreso del Equipo:</label>
+                    <input type="date"> 
+                    <br><br>
+
+                    <label id="Tipo">Equipo:</label>
+                    <select name="Tipos">
+                        <option style="color: gray;">Elija el Equipo</option>
+                        <option>PC</option>
+                        <option>Laptop</option>
+                    </select> 
+                    <br><br>
+
+                    <label id="Obs">Describa el problema:</label>
+                    <textarea name="Comentarios" rows="" cols=""></textarea> 
+                    <br><br>
+
+                    <label id="Email">Email:</label>
+                    <input type="email"> 
+                    <br><br><br>
+                </form>
+            </div>
+        </main>
+        <div>
+            <form>
+                <h3>Relevamiento De Componentes</h3>
+
+                <label>Tuvo Limpiezas?</label>
+                <select name="Limpieza">
+                    <option>Si</option>
+                    <option>No</option>
+                </select>
+
+                <h4>Fuente de Alimentacion</h4>
+
+                <label id="">Marca:</label>
+                <input type=""> 
+                <br><br>
+
+                <label id="">Potencia:</label>
+                <input type="" placeholder="ESCRIBA">
+                <br><br>
+
+                <label>Certificado de Calidad:</label>
+                <select>
+                    <option ></option>
+                    <option>80 PLUS</option>
+                    <option>80 PLUS Bronze</option>
+                    <option>80 PLUS Silver</option>
+                    <option>80 PLUS Gold</option>
+                    <option>80 PLUS Platinum</option>
+                    <option>80 PLUS Titanium</option>
+                </select>
+                <br><br>
+
+                <label id="">Funciona:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija una Opción</option>
+                    <option style="color: rgb(0, 255, 13);">SI</option>
+                    <option style="color: rgb(234, 255, 0);">CON PROBLEMAS</option>
+                    <option style="color: rgb(255, 0, 0);">NO</option>
+                </select>
+                <br><br>
+
+                <label id="">Estado:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija una opción</option>
+                    <option style="color: rgb(0, 79, 249);">Perfecta</option>
+                    <option style="color: rgb(0, 255, 13);">Muy Bien</option>
+                    <option style="color: rgb(234, 255, 0);">Bien</option>
+                    <option style="color: rgb(255, 123, 0);">Mal</option>
+                    <option style="color: rgb(255, 0, 0);">Hecha bosta</option>
+                </select> <br><br>
+
+                <label id="Obs">Observaciones:</label>
+                <textarea name="Comentarios" rows="" cols=""></textarea> 
+                <br><br>
+
+                <h4>Placa Madre</h4>
+                <label>Marca:</label>
+                <input type="text" name="marca">
+                <br><br>
+
+                <label>Modelo:</label>
+                <input type="text" name="modelo">
+                <br><br>
+
+                <label id="">Tipo de Socket:</label>
+                <select name="funciona">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option>LGA</option>
+                    <option>BGA</option>
+                    <option>PGA</option>
+                </select>
+                <br><br>
+
+                <label id="">RAM compatible:</label>
+                <select name="funciona">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option>DDR</option>
+                    <option>DDR2</option>
+                    <option>DDR3</option>
+                    <option>DDR4</option>
+                    <option>DDR5</option>
+                </select> 
+                <br><br>
+
+                <label>Slot de ram:</label>
+                <input type="number" name="slot de ram">
+                <br><br>
+
+                <label>Slot de expancion:</label>
+                <input type="number" name="slot de expansion">
+                <br><br>
+
+
+                <label id="">Funciona:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 255, 13);">SI</option>
+                    <option style="color: rgb(234, 255, 0);">MASO</option>
+                    <option style="color: rgb(255, 0, 0);">NO</option>
+                </select>
+                <br><br>
+
+                <label id="">Estado:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 79, 249);">PERFECTO</option>
+                    <option style="color: rgb(0, 255, 13);">BUENO</option>
+                    <option style="color: rgb(234, 255, 0);">ACEPTABLE</option>
+                    <option style="color: rgb(255, 123, 0);">MALO</option>
+                    <option style="color: rgb(255, 0, 0);">MALISIMO</option>
+                </select> 
+                <br><br>
+
+                <label id="Obs">Observaciones:</label>
+                <textarea name="Comentarios" rows="" cols=""></textarea> 
+                <br><br>
+
+                <h4>RAM</h4>
+                <label id="">Marca:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Modelo:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Modelo de Socket:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Capacidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Cantidad de RAM:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Conexion de discos:</label>
+                <select name="funciona">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option>IDE</option>
+                    <option>SATA</option>
+                    <option>Ambas</option>
+                </select>
+                <br><br>
+
+                <label id="">Funciona:</label>
+                <select name="funciona">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 255, 13);">SI</option>
+                    <option style="color: rgb(234, 255, 0);">PROBLEMAS</option>
+                    <option style="color: rgb(255, 0, 0);">NO</option>
+                </select>
+                <br><br>
+
+                <label id="">Estado:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 79, 249);">PERFECTO</option>
+                    <option style="color: rgb(0, 255, 13);">OPTIMO</option>
+                    <option style="color: rgb(234, 255, 0);">ACEPTABLE</option>
+                    <option style="color: rgb(255, 123, 0);">MALO</option>
+                    <option style="color: rgb(255, 0, 0);">CRITICO</option>
+                </select> 
+                <br><br>
+
+                <label id="Obs">Observaciones:</label>
+                <textarea name="Comentarios" rows="" cols=""></textarea> 
+                <br><br>
+
+                <h4>Placa de Video</h4>
+                <label id="">Marca:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Modelo:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Capacidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Cantidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Funciona:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 255, 13);">SI</option>
+                    <option style="color: rgb(234, 255, 0);">PROBLEMAS</option>
+                    <option style="color: rgb(255, 0, 0);">NO</option>
+                </select>
+                <br><br>
+
+                <label id="">Estado:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 79, 249);">PERFECTO</option>
+                    <option style="color: rgb(0, 255, 13);">OPTIMO</option>
+                    <option style="color: rgb(234, 255, 0);">ACEPTABLE</option>
+                    <option style="color: rgb(255, 123, 0);">MALO</option>
+                    <option style="color: rgb(255, 0, 0);">CRITICO</option>
+                </select> 
+                <br><br>
+
+                <label id="Obs">Observaciones:</label>
+                <textarea name="Comentarios" rows="" cols=""></textarea> 
+                <br><br>
+
+                <h4>Discos</h4>
+                <label id="">Tipo:</label>
+                <select>
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option>HDD</option>
+                    <option>SSD</option>
+                    <option>M.2</option>
+                </select>
+                <br><br>
+                
+                <label id="">Marca:</label>
+                <input type="" placeholder="ESCRIBA">
+                <br><br>
+
+                <label id="">Capacidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Cantidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Funciona:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 255, 13);">SI</option>
+                    <option style="color: rgb(234, 255, 0);">PROBLEMAS</option>
+                    <option style="color: rgb(255, 0, 0);">NO</option>
+                </select>
+                <br><br>
+
+                <label id="">Estado:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 79, 249);">PERFECTO</option>
+                    <option style="color: rgb(0, 255, 13);">OPTIMO</option>
+                    <option style="color: rgb(234, 255, 0);">ACEPTABLE</option>
+                    <option style="color: rgb(255, 123, 0);">MALO</option>
+                    <option style="color: rgb(255, 0, 0);">CRITICO</option>
+                </select> 
+                <br><br>
+
+                <label id="Obs">Observaciones:</label>
+                <textarea name="Comentarios" rows="" cols=""></textarea> 
+                <br><br>
+
+                <h4>Disqueteras</h4>
+                <label id="">Marca:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Modelo:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Capacidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Cantidad:</label>
+                <input type="" placeholder="ESCRIBA"> 
+                <br><br>
+
+                <label id="">Funciona:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 255, 13);">SI</option>
+                    <option style="color: rgb(234, 255, 0);">PROBLEMAS</option>
+                    <option style="color: rgb(255, 0, 0);">NO</option>
+                </select>
+                <br><br>
+
+                <label id="">Estado:</label>
+                <select name="Estado">
+                    <option style="color: gray;">Elija Una Opción</option>
+                    <option style="color: rgb(0, 79, 249);">PERFECTO</option>
+                    <option style="color: rgb(0, 255, 13);">OPTIMO</option>
+                    <option style="color: rgb(234, 255, 0);">ACEPTABLE</option>
+                    <option style="color: rgb(255, 123, 0);">MALO</option>
+                    <option style="color: rgb(255, 0, 0);">CRITICO</option>
+                </select> 
+                <br><br>
+
+                <label id="Obs">Observaciones:</label>
+                <textarea name="Comentarios" rows="" cols=""></textarea> 
+                <br><br>
+            </form>
+        </div>
+        
+</header>
+</body>
+</html>
